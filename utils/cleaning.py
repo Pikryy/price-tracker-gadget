@@ -8,7 +8,6 @@ CLEAN_PATH = "data/clean_gadget.csv"
 
 def _buat_nama(row):
     brand, model = str(row["brand"]).strip(), str(row["model"]).strip()
-    # hindari "Vivo vivo S2 5G"
     dasar = model if model.lower().startswith(brand.lower()) else f"{brand.title()} {model}"
     return f"{dasar} ({row['ram']:g}/{row['storage']:g}GB)"
 

@@ -29,7 +29,7 @@ with st.sidebar:
         "Baterai terbesar", "Kamera tertinggi",
     ])
 
-# ---------- Terapkan filter ----------
+# ---------- Filter ----------
 m = df["price_idr"].between(harga[0] * 1e6, harga[1] * 1e6)
 if kata:
     m &= df["nama"].str.contains(kata, case=False, na=False)
@@ -60,7 +60,7 @@ kolom_urut = {
 kol, asc = kolom_urut[urut]
 hasil = hasil.sort_values(kol, ascending=asc, na_position="last").reset_index(drop=True)
 
-# ---------- Tabel hasil ----------
+# ---------- Hasil ----------
 st.write(f"Ditemukan **{len(hasil):,}** gadget dari {len(df):,}.")
 
 tampil = hasil[[
