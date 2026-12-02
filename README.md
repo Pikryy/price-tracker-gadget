@@ -108,22 +108,6 @@ price-tracker-gadget/
 └── README.md
 ```
 
-## 📸 Screenshot
-
-| Cari Gadget | Dashboard |
-|---|---|
-| ![Cari](screenshots/cari.png) | ![Dashboard](screenshots/dashboard.png) |
-| **Bandingkan** | **Chatbot** |
-| ![Bandingkan](screenshots/bandingkan.png) | ![Chatbot](screenshots/chatbot.png) |
-
-## 👥 Tim
-
-| Nama | NIM | Tugas |
-|---|---|---|
-| [Nama] | [NIM] | [mis. cleaning dan scoring] |
-| [Nama] | [NIM] | [mis. halaman Streamlit] |
-| [Nama] | [NIM] | [mis. chatbot] |
-
 ## ⚠️ Disclaimer
 
 Proyek untuk keperluan pembelajaran. Harga dan spesifikasi berasal dari dataset publik dan dapat berbeda dengan kondisi pasar saat ini.
